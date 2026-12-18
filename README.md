@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/react/react-highcharts/)** | **[npm](https://www.npmjs.com/package/@stackline/react-highcharts)** | **[Issues](https://github.com/alexandroit/react-highcharts/issues)** | **[Repository](https://github.com/alexandroit/react-highcharts)**
 
-**Current package version:** `19.1.7`
+**Current package version:** `19.1.8`
 
 ---
+
+## What's new in 19.1.8
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `vite` 8.4.4 (CVE-2026-140097).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 4).
 
 ## Why this package?
 
@@ -26,7 +34,7 @@ The React 19 package family is intended for React `19.x` applications. Release `
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/react-highcharts@19.1.7` |
+| Package | `@stackline/react-highcharts@19.1.8` |
 | Peer: `highcharts` | `^11.4.9 \|\| ^12.6.2 \|\| ^13.1.1` |
 | Peer: `react` | `>=19.0.0 <20.0.0` |
 | Peer: `react-dom` | `>=19.0.0 <20.0.0` |
@@ -42,7 +50,7 @@ Each package family targets one React major. Keep the package major aligned with
 
 | Package family | React family | Peer range | Install |
 | :---: | :---: | :---: | :--- |
-| `19.x` | React `19.x` | `>=19.0.0 <20.0.0` | `npm install @stackline/react-highcharts@19.1.7 highcharts@13.1.1 --save-exact` |
+| `19.x` | React `19.x` | `>=19.0.0 <20.0.0` | `npm install @stackline/react-highcharts@19.1.8 highcharts@13.1.1 --save-exact` |
 | `18.x` | React `18.x` | `>=18.0.0 <19.0.0` | Historical line; see the security note below |
 | `17.x` | React `17.x` | `>=17.0.0 <18.0.0` | Historical line; see the security note below |
 
@@ -75,7 +83,7 @@ npm install @stackline/react-highcharts highcharts
 
 The package declares `highcharts`, `react`, and `react-dom` as peer dependencies so your application owns the Highcharts build, modules, license, and React runtime.
 
-Use `npm install @stackline/react-highcharts@19.1.7 highcharts@13.1.1 --save-exact` when your release process pins exact dependency versions.
+Use `npm install @stackline/react-highcharts@19.1.8 highcharts@13.1.1 --save-exact` when your release process pins exact dependency versions.
 
 ## Usage
 
